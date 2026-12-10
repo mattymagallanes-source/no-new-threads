@@ -1,0 +1,22 @@
+{
+  "sampleMode": false,
+  "ebay": "nonewthreads",
+  "email": "",
+  "instagram": "",
+  "tiktok": "",
+  "newsletterFormAction": "",
+  "newsletterEmailField": "email",
+  "discountCode": "",
+  "discountText": "10% off your next piece",
+  "nextDrop": "soon",
+  "shipping": "Ships within the US. The shipping cost shows at checkout.",
+  "returns": "Every piece is one of one, so all sales are final.",
+  "marquee": [
+    "Vintage band, tour, sports and wrestling tees",
+    "Every piece is one of one",
+    "Shop us on eBay: nonewthreads",
+    "Bored? Play Thrift Sweeper on the desktop"
+  ],
+  "location": "Online shop",
+  "hours": []
+}

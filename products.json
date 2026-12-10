@@ -1,0 +1,117 @@
+{
+  "products": [
+    {
+      "id": "kiss-flame-aop-96",
+      "name": "KISS flame all-over print tee, deadstock",
+      "rack": "tops",
+      "era": "'96",
+      "size": "XL",
+      "price": 550,
+      "sold": false,
+      "photos": [
+        "photos/kiss-flame-aop-96-front.jpg"
+      ],
+      "measurements": {},
+      "condition": "New with tags. Deadstock, never worn.",
+      "details": "1996 KISS all-over flame print band tee on a red mineral-wash body. Full band in front of a wall of fire. Cronies tag, made in the USA.",
+      "buyLink": ""
+    },
+    {
+      "id": "ratm-giant-brown-90s",
+      "name": "Rage Against the Machine tee, Giant tag",
+      "rack": "tops",
+      "era": "90s",
+      "size": "M",
+      "price": 110,
+      "sold": false,
+      "photos": [
+        "photos/ratm-giant-brown-90s-front.jpg"
+      ],
+      "measurements": {},
+      "condition": "Pre-owned, good.",
+      "details": "Vintage 90s Rage Against the Machine band tee in faded brown, with a black-and-white live photo print. Giant tag.",
+      "buyLink": ""
+    },
+    {
+      "id": "nwo-wolfpac-98",
+      "name": "nWo Wolfpac wrestling tee",
+      "rack": "tops",
+      "era": "'98",
+      "size": "L",
+      "price": 105,
+      "sold": false,
+      "photos": [
+        "photos/nwo-wolfpac-98-front.jpg"
+      ],
+      "measurements": {},
+      "condition": "Pre-owned vintage. See photos.",
+      "details": "1998 nWo new world order tee with Sting, Kevin Nash, Macho Man and Lex Luger. T-America tag.",
+      "buyLink": ""
+    },
+    {
+      "id": "coachella-04",
+      "name": "Coachella 2004 festival tee",
+      "rack": "tops",
+      "era": "'04",
+      "size": "2XL",
+      "price": null,
+      "sold": false,
+      "photos": [
+        "photos/coachella-04-front.jpg"
+      ],
+      "measurements": {},
+      "condition": "Pre-owned vintage. See photos.",
+      "details": "2004 Coachella Music & Arts Festival tee, Indio, California. Lineup printed on the back. Gildan Heavy Cotton tag.",
+      "buyLink": ""
+    },
+    {
+      "id": "kiss-rock-the-nation-04",
+      "name": "KISS Rock the Nation tour tee, deadstock",
+      "rack": "tops",
+      "era": "'04",
+      "size": "M",
+      "price": 69.99,
+      "sold": false,
+      "photos": [
+        "photos/kiss-rock-the-nation-04-front.jpg"
+      ],
+      "measurements": {},
+      "condition": "New with tags. Deadstock, never worn.",
+      "details": "2004 KISS Rock the Nation tour shirt. Chrome KISS logo with all four members on the front, Rock the Nation tour graphic on the back. Tennessee River tag.",
+      "buyLink": ""
+    },
+    {
+      "id": "49ers-5x-champs-95",
+      "name": "49ers 5-time Super Bowl champs tee",
+      "rack": "tops",
+      "era": "'95",
+      "size": "L",
+      "price": 60,
+      "sold": false,
+      "photos": [
+        "photos/49ers-5x-champs-95-front.jpg"
+      ],
+      "measurements": {},
+      "condition": "Pre-owned vintage. See photos for wear.",
+      "details": "1995 San Francisco 49ers Super Bowl XXIX champions shirt. Joe Robbie Stadium, Miami, Florida, Sunday, January 29, 1995. Blank back.",
+      "buyLink": ""
+    },
+    {
+      "id": "harley-rules-columbus",
+      "name": "Harley-Davidson \"Rules\" tee, A.D. Farrow Co.",
+      "rack": "tops",
+      "era": "",
+      "size": "L",
+      "price": null,
+      "sold": false,
+      "photos": [
+        "photos/harley-rules-columbus-front.jpg"
+      ],
+      "measurements": {},
+      "condition": "Pre-owned vintage. See photos.",
+      "details": "Green Harley-Davidson Motorcycles \"Rules, Est. 1903\" tee. Back print from A.D. Farrow Co., Columbus, Ohio. Holoubek tag.",
+      "buyLink": ""
+    }
+  ],
+  "lookbook": []
+}
